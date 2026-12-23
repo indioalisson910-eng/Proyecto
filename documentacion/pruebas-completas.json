@@ -1,0 +1,1183 @@
+{
+  "casos": [
+    {
+      "prueba": "quiz pregunta 1 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; error con pista; respuesta correcta 2"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 1 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 1 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; acierto; respuesta correcta 2"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 1 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 1 opcion 3",
+      "correcto": true,
+      "detalle": "Seleccion 3; error con pista; respuesta correcta 2"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 1 opcion 3",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 2 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; error con pista; respuesta correcta 3"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 2 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 2 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; error con pista; respuesta correcta 3"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 2 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 2 opcion 3",
+      "correcto": true,
+      "detalle": "Seleccion 3; acierto; respuesta correcta 3"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 2 opcion 3",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 3 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; acierto; respuesta correcta 1"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 3 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 3 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; error con pista; respuesta correcta 1"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 3 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 3 opcion 3",
+      "correcto": true,
+      "detalle": "Seleccion 3; error con pista; respuesta correcta 1"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 3 opcion 3",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 4 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; error con pista; respuesta correcta 2"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 4 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 4 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; acierto; respuesta correcta 2"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 4 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 4 opcion 3",
+      "correcto": true,
+      "detalle": "Seleccion 3; error con pista; respuesta correcta 2"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 4 opcion 3",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 5 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; error con pista; respuesta correcta 3"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 5 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 5 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; error con pista; respuesta correcta 3"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 5 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 5 opcion 3",
+      "correcto": true,
+      "detalle": "Seleccion 3; acierto; respuesta correcta 3"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 5 opcion 3",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 6 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; acierto; respuesta correcta 1"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 6 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 6 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; error con pista; respuesta correcta 1"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 6 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 6 opcion 3",
+      "correcto": true,
+      "detalle": "Seleccion 3; error con pista; respuesta correcta 1"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 6 opcion 3",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 7 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; error con pista; respuesta correcta 2"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 7 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 7 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; acierto; respuesta correcta 2"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 7 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 7 opcion 3",
+      "correcto": true,
+      "detalle": "Seleccion 3; error con pista; respuesta correcta 2"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 7 opcion 3",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 8 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; error con pista; respuesta correcta 3"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 8 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 8 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; error con pista; respuesta correcta 3"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 8 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 8 opcion 3",
+      "correcto": true,
+      "detalle": "Seleccion 3; acierto; respuesta correcta 3"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 8 opcion 3",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 9 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; acierto; respuesta correcta 1"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 9 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 9 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; error con pista; respuesta correcta 1"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 9 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 9 opcion 3",
+      "correcto": true,
+      "detalle": "Seleccion 3; error con pista; respuesta correcta 1"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 9 opcion 3",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 10 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; error con pista; respuesta correcta 2"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 10 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 10 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; acierto; respuesta correcta 2"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 10 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz pregunta 10 opcion 3",
+      "correcto": true,
+      "detalle": "Seleccion 3; error con pista; respuesta correcta 2"
+    },
+    {
+      "prueba": "quiz reinicio tras pregunta 10 opcion 3",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "quiz resultado 0 de 10",
+      "correcto": true,
+      "detalle": "Revisa nuevamente las recomendaciones de seguridad. Cada intento te ayuda a mejorar. Repasa las pistas y vuelve a intentarlo cuando quieras."
+    },
+    {
+      "prueba": "quiz resultado 1 de 10",
+      "correcto": true,
+      "detalle": "Revisa nuevamente las recomendaciones de seguridad. Cada intento te ayuda a mejorar. Repasa las pistas y vuelve a intentarlo cuando quieras."
+    },
+    {
+      "prueba": "quiz resultado 2 de 10",
+      "correcto": true,
+      "detalle": "Revisa nuevamente las recomendaciones de seguridad. Cada intento te ayuda a mejorar. Repasa las pistas y vuelve a intentarlo cuando quieras."
+    },
+    {
+      "prueba": "quiz resultado 3 de 10",
+      "correcto": true,
+      "detalle": "Revisa nuevamente las recomendaciones de seguridad. Cada intento te ayuda a mejorar. Repasa las pistas y vuelve a intentarlo cuando quieras."
+    },
+    {
+      "prueba": "quiz resultado 4 de 10",
+      "correcto": true,
+      "detalle": "Revisa nuevamente las recomendaciones de seguridad. Cada intento te ayuda a mejorar. Repasa las pistas y vuelve a intentarlo cuando quieras."
+    },
+    {
+      "prueba": "quiz resultado 5 de 10",
+      "correcto": true,
+      "detalle": "¡Buen trabajo! Puedes seguir aprendiendo. Cada intento te ayuda a mejorar. Repasa las pistas y vuelve a intentarlo cuando quieras."
+    },
+    {
+      "prueba": "quiz resultado 6 de 10",
+      "correcto": true,
+      "detalle": "¡Buen trabajo! Puedes seguir aprendiendo. Cada intento te ayuda a mejorar. Repasa las pistas y vuelve a intentarlo cuando quieras."
+    },
+    {
+      "prueba": "quiz resultado 7 de 10",
+      "correcto": true,
+      "detalle": "¡Buen trabajo! Puedes seguir aprendiendo. Cada intento te ayuda a mejorar. Repasa las pistas y vuelve a intentarlo cuando quieras."
+    },
+    {
+      "prueba": "quiz resultado 8 de 10",
+      "correcto": true,
+      "detalle": "¡Excelente! Conoces buenas prácticas de seguridad digital."
+    },
+    {
+      "prueba": "quiz resultado 9 de 10",
+      "correcto": true,
+      "detalle": "¡Excelente! Conoces buenas prácticas de seguridad digital."
+    },
+    {
+      "prueba": "quiz resultado 10 de 10",
+      "correcto": true,
+      "detalle": "¡Excelente! Conoces buenas prácticas de seguridad digital."
+    },
+    {
+      "prueba": "tf pregunta 1 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; error con pista; respuesta correcta 2"
+    },
+    {
+      "prueba": "tf reinicio tras pregunta 1 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "tf pregunta 1 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; acierto; respuesta correcta 2"
+    },
+    {
+      "prueba": "tf reinicio tras pregunta 1 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "tf pregunta 2 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; acierto; respuesta correcta 1"
+    },
+    {
+      "prueba": "tf reinicio tras pregunta 2 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "tf pregunta 2 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; error con pista; respuesta correcta 1"
+    },
+    {
+      "prueba": "tf reinicio tras pregunta 2 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "tf pregunta 3 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; error con pista; respuesta correcta 2"
+    },
+    {
+      "prueba": "tf reinicio tras pregunta 3 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "tf pregunta 3 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; acierto; respuesta correcta 2"
+    },
+    {
+      "prueba": "tf reinicio tras pregunta 3 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "tf pregunta 4 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; acierto; respuesta correcta 1"
+    },
+    {
+      "prueba": "tf reinicio tras pregunta 4 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "tf pregunta 4 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; error con pista; respuesta correcta 1"
+    },
+    {
+      "prueba": "tf reinicio tras pregunta 4 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "tf pregunta 5 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; error con pista; respuesta correcta 2"
+    },
+    {
+      "prueba": "tf reinicio tras pregunta 5 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "tf pregunta 5 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; acierto; respuesta correcta 2"
+    },
+    {
+      "prueba": "tf reinicio tras pregunta 5 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "tf resultado 0 de 5",
+      "correcto": true,
+      "detalle": "Cada intento cuenta. Repasa las explicaciones y vuelve a practicar."
+    },
+    {
+      "prueba": "tf resultado 1 de 5",
+      "correcto": true,
+      "detalle": "Cada intento cuenta. Repasa las explicaciones y vuelve a practicar."
+    },
+    {
+      "prueba": "tf resultado 2 de 5",
+      "correcto": true,
+      "detalle": "Cada intento cuenta. Repasa las explicaciones y vuelve a practicar."
+    },
+    {
+      "prueba": "tf resultado 3 de 5",
+      "correcto": true,
+      "detalle": "Cada intento cuenta. Repasa las explicaciones y vuelve a practicar."
+    },
+    {
+      "prueba": "tf resultado 4 de 5",
+      "correcto": true,
+      "detalle": "Cada intento cuenta. Repasa las explicaciones y vuelve a practicar."
+    },
+    {
+      "prueba": "tf resultado 5 de 5",
+      "correcto": true,
+      "detalle": "¡Muy bien! Has reconocido todas las situaciones."
+    },
+    {
+      "prueba": "risk pregunta 1 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; acierto; respuesta correcta 1"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 1 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 1 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; error con pista; respuesta correcta 1"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 1 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 1 opcion 3",
+      "correcto": true,
+      "detalle": "Seleccion 3; error con pista; respuesta correcta 1"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 1 opcion 3",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 1 opcion 4",
+      "correcto": true,
+      "detalle": "Seleccion 4; error con pista; respuesta correcta 1"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 1 opcion 4",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 1 opcion 5",
+      "correcto": true,
+      "detalle": "Seleccion 5; error con pista; respuesta correcta 1"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 1 opcion 5",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 2 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; error con pista; respuesta correcta 2"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 2 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 2 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; acierto; respuesta correcta 2"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 2 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 2 opcion 3",
+      "correcto": true,
+      "detalle": "Seleccion 3; error con pista; respuesta correcta 2"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 2 opcion 3",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 2 opcion 4",
+      "correcto": true,
+      "detalle": "Seleccion 4; error con pista; respuesta correcta 2"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 2 opcion 4",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 2 opcion 5",
+      "correcto": true,
+      "detalle": "Seleccion 5; error con pista; respuesta correcta 2"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 2 opcion 5",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 3 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; error con pista; respuesta correcta 3"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 3 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 3 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; error con pista; respuesta correcta 3"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 3 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 3 opcion 3",
+      "correcto": true,
+      "detalle": "Seleccion 3; acierto; respuesta correcta 3"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 3 opcion 3",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 3 opcion 4",
+      "correcto": true,
+      "detalle": "Seleccion 4; error con pista; respuesta correcta 3"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 3 opcion 4",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 3 opcion 5",
+      "correcto": true,
+      "detalle": "Seleccion 5; error con pista; respuesta correcta 3"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 3 opcion 5",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 4 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; error con pista; respuesta correcta 4"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 4 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 4 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; error con pista; respuesta correcta 4"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 4 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 4 opcion 3",
+      "correcto": true,
+      "detalle": "Seleccion 3; error con pista; respuesta correcta 4"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 4 opcion 3",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 4 opcion 4",
+      "correcto": true,
+      "detalle": "Seleccion 4; acierto; respuesta correcta 4"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 4 opcion 4",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 4 opcion 5",
+      "correcto": true,
+      "detalle": "Seleccion 5; error con pista; respuesta correcta 4"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 4 opcion 5",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 5 opcion 1",
+      "correcto": true,
+      "detalle": "Seleccion 1; error con pista; respuesta correcta 5"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 5 opcion 1",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 5 opcion 2",
+      "correcto": true,
+      "detalle": "Seleccion 2; error con pista; respuesta correcta 5"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 5 opcion 2",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 5 opcion 3",
+      "correcto": true,
+      "detalle": "Seleccion 3; error con pista; respuesta correcta 5"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 5 opcion 3",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 5 opcion 4",
+      "correcto": true,
+      "detalle": "Seleccion 4; error con pista; respuesta correcta 5"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 5 opcion 4",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk pregunta 5 opcion 5",
+      "correcto": true,
+      "detalle": "Seleccion 5; acierto; respuesta correcta 5"
+    },
+    {
+      "prueba": "risk reinicio tras pregunta 5 opcion 5",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "risk resultado 0 de 5",
+      "correcto": true,
+      "detalle": "Cada intento cuenta. Repasa las explicaciones y vuelve a practicar."
+    },
+    {
+      "prueba": "risk resultado 1 de 5",
+      "correcto": true,
+      "detalle": "Cada intento cuenta. Repasa las explicaciones y vuelve a practicar."
+    },
+    {
+      "prueba": "risk resultado 2 de 5",
+      "correcto": true,
+      "detalle": "Cada intento cuenta. Repasa las explicaciones y vuelve a practicar."
+    },
+    {
+      "prueba": "risk resultado 3 de 5",
+      "correcto": true,
+      "detalle": "Cada intento cuenta. Repasa las explicaciones y vuelve a practicar."
+    },
+    {
+      "prueba": "risk resultado 4 de 5",
+      "correcto": true,
+      "detalle": "Cada intento cuenta. Repasa las explicaciones y vuelve a practicar."
+    },
+    {
+      "prueba": "risk resultado 5 de 5",
+      "correcto": true,
+      "detalle": "¡Muy bien! Has reconocido todas las situaciones."
+    },
+    {
+      "prueba": "No avanzar sin responder quiz",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "No avanzar sin responder verdadero falso",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "No avanzar sin responder riesgos",
+      "correcto": true,
+      "detalle": ""
+    }
+  ],
+  "banco": {
+    "quiz": [
+      {
+        "numero": 1,
+        "pregunta": "Recibes un mensaje: ganaste un teléfono y debes ingresar tu contraseña. ¿Qué haces?",
+        "opciones": [
+          "AEscribo la contraseña para recibir el premio.",
+          "BNo entrego datos y verifico el mensaje con un adulto.",
+          "CReenvío el enlace a mis amigos."
+        ],
+        "indice_correcto": 1,
+        "explicacion": "La respuesta correcta es: No entrego datos y verifico el mensaje con un adulto. Un premio inesperado que pide tu contraseña es una señal de engaño. No abras el enlace y verifica por un canal conocido."
+      },
+      {
+        "numero": 2,
+        "pregunta": "Una persona te insulta repetidamente en un chat. ¿Cuál es una buena primera decisión?",
+        "opciones": [
+          "AResponder con amenazas.",
+          "BPublicar sus datos personales.",
+          "CHacer una pausa y buscar apoyo sin responder agresivamente."
+        ],
+        "indice_correcto": 2,
+        "explicacion": "La respuesta correcta es: Hacer una pausa y buscar apoyo sin responder agresivamente. No tienes que soportarlo ni resolverlo solo. Evita aumentar el conflicto y acude a un adulto de confianza."
+      },
+      {
+        "numero": 3,
+        "pregunta": "¿Qué información ayuda a conservar una evidencia?",
+        "opciones": [
+          "ACapturas con mensajes, usuario, fecha y hora.",
+          "BSolo el apodo de un amigo que lo vio.",
+          "CUna captura editada para borrar todo el contexto."
+        ],
+        "indice_correcto": 0,
+        "explicacion": "La respuesta correcta es: Capturas con mensajes, usuario, fecha y hora. El contexto ayuda a comprender lo ocurrido. Guarda las evidencias en privado y muéstralas a un adulto; no las difundas."
+      },
+      {
+        "numero": 4,
+        "pregunta": "¿Qué práctica protege mejor tus cuentas?",
+        "opciones": [
+          "AUsar tu cumpleaños en todas.",
+          "BUsar claves largas y diferentes, y verificación en dos pasos.",
+          "CCompartir la clave con tu mejor amigo."
+        ],
+        "indice_correcto": 1,
+        "explicacion": "La respuesta correcta es: Usar claves largas y diferentes, y verificación en dos pasos. Una contraseña distinta limita el daño si una cuenta se compromete. La verificación en dos pasos añade protección."
+      },
+      {
+        "numero": 5,
+        "pregunta": "Crean una cuenta con tu foto y escriben como si fueras tú. ¿Qué riesgo reconoces?",
+        "opciones": [
+          "AUna actualización del sistema.",
+          "BUna copia de seguridad.",
+          "CSuplantación de identidad."
+        ],
+        "indice_correcto": 2,
+        "explicacion": "La respuesta correcta es: Suplantación de identidad. Hacerse pasar por otra persona es suplantación. Conserva evidencias, reporta el perfil y avisa a un adulto y a tus contactos."
+      },
+      {
+        "numero": 6,
+        "pregunta": "Un desconocido te ofrece monedas de un juego si instalas un archivo. ¿Qué haces?",
+        "opciones": [
+          "ANo lo instalo y consulto con un adulto.",
+          "BDesactivo la protección del equipo.",
+          "CLo instalo porque parece divertido."
+        ],
+        "indice_correcto": 0,
+        "explicacion": "La respuesta correcta es: No lo instalo y consulto con un adulto. Los archivos que prometen ventajas gratuitas pueden contener malware. Descarga solo desde fuentes oficiales y verifica antes."
+      },
+      {
+        "numero": 7,
+        "pregunta": "Ves que humillan a un compañero en un grupo. ¿Cómo puedes ayudar?",
+        "opciones": [
+          "ACompartiendo la publicación para que todos la vean.",
+          "BApoyándolo, sin difundir la burla, y avisando a un adulto.",
+          "CReaccionando con emojis de risa."
+        ],
+        "indice_correcto": 1,
+        "explicacion": "La respuesta correcta es: Apoyándolo, sin difundir la burla, y avisando a un adulto. Como observador puedes frenar la difusión, acompañar a la persona afectada y pedir ayuda."
+      },
+      {
+        "numero": 8,
+        "pregunta": "Antes de publicar una foto con tus compañeros, ¿qué conviene hacer?",
+        "opciones": [
+          "APublicarla con la dirección de sus casas.",
+          "BEtiquetar a todos sin preguntar.",
+          "CPedir permiso y revisar qué información aparece."
+        ],
+        "indice_correcto": 2,
+        "explicacion": "La respuesta correcta es: Pedir permiso y revisar qué información aparece. Respeta la privacidad de los demás. Revisa si se ven ubicaciones, documentos u otros datos personales."
+      },
+      {
+        "numero": 9,
+        "pregunta": "¿Bloquear y reportar significan lo mismo?",
+        "opciones": [
+          "ANo: bloquear limita el contacto; reportar avisa a la plataforma.",
+          "BSí: siempre son exactamente lo mismo.",
+          "CSí: ambas acciones borran todas las pruebas."
+        ],
+        "indice_correcto": 0,
+        "explicacion": "La respuesta correcta es: No: bloquear limita el contacto; reportar avisa a la plataforma. Son herramientas diferentes. Si es seguro, conserva evidencias antes de usarlas y solicita acompañamiento."
+      },
+      {
+        "numero": 10,
+        "pregunta": "Pediste ayuda, pero el acoso continúa. ¿Qué puedes hacer?",
+        "opciones": [
+          "AEnfrentarlo en silencio.",
+          "BVolver a pedir apoyo y acudir a otro adulto si es necesario.",
+          "CEntregar tu contraseña para que termine."
+        ],
+        "indice_correcto": 1,
+        "explicacion": "La respuesta correcta es: Volver a pedir apoyo y acudir a otro adulto si es necesario. Sigue buscando apoyo. Tus padres, representantes, docentes, DECE y autoridades de la institución pueden acompañarte."
+      }
+    ],
+    "tf": [
+      {
+        "numero": 1,
+        "pregunta": "Compartir mi contraseña con mi mejor amigo es seguro.",
+        "opciones": [
+          "Verdadero",
+          "Falso"
+        ],
+        "indice_correcto": 1,
+        "explicacion": "Respuesta: Falso. Las contraseñas son privadas. Puedes cuidar una amistad sin compartir el acceso a tus cuentas."
+      },
+      {
+        "numero": 2,
+        "pregunta": "Debo guardar evidencias antes de bloquear a una persona que me acosa, si puedo hacerlo sin ponerme en riesgo.",
+        "opciones": [
+          "Verdadero",
+          "Falso"
+        ],
+        "indice_correcto": 0,
+        "explicacion": "Respuesta: Verdadero. Las capturas con contexto ayudan a explicar lo ocurrido a un adulto y a reportarlo."
+      },
+      {
+        "numero": 3,
+        "pregunta": "Una cuenta privada impide que alguien haga capturas de mis publicaciones.",
+        "opciones": [
+          "Verdadero",
+          "Falso"
+        ],
+        "indice_correcto": 1,
+        "explicacion": "Respuesta: Falso. La privacidad limita quién ve el contenido, pero alguien todavía puede copiarlo o reenviarlo."
+      },
+      {
+        "numero": 4,
+        "pregunta": "Si veo ciberacoso, puedo apoyar sin compartir las burlas.",
+        "opciones": [
+          "Verdadero",
+          "Falso"
+        ],
+        "indice_correcto": 0,
+        "explicacion": "Respuesta: Verdadero. Acompañar, reportar y avisar a un adulto ayuda a detener la difusión."
+      },
+      {
+        "numero": 5,
+        "pregunta": "Un candado en una página demuestra que cualquier premio que ofrece es real.",
+        "opciones": [
+          "Verdadero",
+          "Falso"
+        ],
+        "indice_correcto": 1,
+        "explicacion": "Respuesta: Falso. Una conexión cifrada no garantiza que quien administra la página sea honesto."
+      }
+    ],
+    "risk": [
+      {
+        "numero": 1,
+        "pregunta": "Un correo imita a tu juego favorito y pide tu contraseña para evitar que cierren tu cuenta.",
+        "opciones": [
+          "Phishing",
+          "Ciberacoso",
+          "Suplantación",
+          "Enlace sospechoso",
+          "Robo de información"
+        ],
+        "indice_correcto": 0,
+        "explicacion": "Respuesta: Phishing. Imita un servicio y utiliza urgencia para conseguir tus datos."
+      },
+      {
+        "numero": 2,
+        "pregunta": "En un grupo publican insultos y burlas contra una compañera todos los días.",
+        "opciones": [
+          "Phishing",
+          "Ciberacoso",
+          "Suplantación",
+          "Enlace sospechoso",
+          "Robo de información"
+        ],
+        "indice_correcto": 1,
+        "explicacion": "Respuesta: Ciberacoso. La humillación repetida en un entorno digital es ciberacoso."
+      },
+      {
+        "numero": 3,
+        "pregunta": "Alguien crea un perfil con tu nombre y fotografía para hacerse pasar por ti.",
+        "opciones": [
+          "Phishing",
+          "Ciberacoso",
+          "Suplantación",
+          "Enlace sospechoso",
+          "Robo de información"
+        ],
+        "indice_correcto": 2,
+        "explicacion": "Respuesta: Suplantación. Utiliza tu identidad para que los demás crean que eres tú."
+      },
+      {
+        "numero": 4,
+        "pregunta": "Un mensaje solo dice “mira esto” y contiene una dirección extraña cuyo destino desconoces.",
+        "opciones": [
+          "Phishing",
+          "Ciberacoso",
+          "Suplantación",
+          "Enlace sospechoso",
+          "Robo de información"
+        ],
+        "indice_correcto": 3,
+        "explicacion": "Respuesta: Enlace sospechoso. No hay contexto ni un destino confiable. No lo abras; verifica con el remitente por otro medio."
+      },
+      {
+        "numero": 5,
+        "pregunta": "Una persona copia tus documentos privados de una cuenta sin tu permiso.",
+        "opciones": [
+          "Phishing",
+          "Ciberacoso",
+          "Suplantación",
+          "Enlace sospechoso",
+          "Robo de información"
+        ],
+        "indice_correcto": 4,
+        "explicacion": "Respuesta: Robo de información. Obtener información privada sin autorización es robo de información."
+      }
+    ]
+  },
+  "generales": [
+    {
+      "prueba": "Carga por file:// con red desactivada",
+      "correcto": true
+    },
+    {
+      "prueba": "Todos los enlaces internos tienen destino",
+      "correcto": true
+    },
+    {
+      "prueba": "Imagen local cargada",
+      "correcto": true
+    },
+    {
+      "prueba": "Sin IDs duplicados",
+      "correcto": true
+    },
+    {
+      "prueba": "Sin estilos ni eventos inline",
+      "correcto": true
+    },
+    {
+      "prueba": "Quiz: 10, 8, 7, 5, 4 y 0 puntos, bloqueo y reinicio",
+      "correcto": true
+    },
+    {
+      "prueba": "tf: aciertos, errores, resultado y reinicio",
+      "correcto": true
+    },
+    {
+      "prueba": "risk: aciertos, errores, resultado y reinicio",
+      "correcto": true
+    },
+    {
+      "prueba": "Checklists: contar y reiniciar ambas listas",
+      "correcto": true
+    },
+    {
+      "prueba": "Tarjetas desplegables abren y cierran",
+      "correcto": true
+    },
+    {
+      "prueba": "Sin desbordamiento horizontal a 1440px",
+      "correcto": true
+    },
+    {
+      "prueba": "Sin desbordamiento horizontal a 1024px",
+      "correcto": true
+    },
+    {
+      "prueba": "Sin desbordamiento horizontal a 768px",
+      "correcto": true
+    },
+    {
+      "prueba": "Sin desbordamiento horizontal a 390px",
+      "correcto": true
+    },
+    {
+      "prueba": "Menu movil: abrir, navegar y cerrar",
+      "correcto": true
+    },
+    {
+      "prueba": "Menu movil: cierre con Escape",
+      "correcto": true
+    },
+    {
+      "prueba": "Sin desbordamiento horizontal a 320px",
+      "correcto": true
+    },
+    {
+      "prueba": "Respeta movimiento reducido",
+      "correcto": true
+    },
+    {
+      "prueba": "Impresion enfocada en ayuda y recursos",
+      "correcto": true
+    },
+    {
+      "prueba": "Evidencias visibles para impresion",
+      "correcto": true
+    },
+    {
+      "prueba": "Estado restaurado tras impresion",
+      "correcto": true
+    },
+    {
+      "prueba": "Sin errores JavaScript ni consola",
+      "correcto": true
+    },
+    {
+      "prueba": "Sin solicitudes HTTP/HTTPS del sitio",
+      "correcto": true
+    }
+  ],
+  "adicionales": [
+    {
+      "prueba": "Respuesta quiz mediante clic de raton",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Error quiz mediante clic de raton muestra pista",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Enlace de repaso no reinicia el quiz",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Panel de ayuda legible sin scroll horizontal movil",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Tab muestra enlace para saltar al contenido",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Saltar al contenido mediante teclado",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Paneles de feedback anunciables",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Volver arriba visible al desplazarse",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Volver arriba lleva al inicio",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Sin almacenamiento de respuestas",
+      "correcto": true,
+      "detalle": ""
+    },
+    {
+      "prueba": "Sin errores de consola durante pruebas completas",
+      "correcto": true,
+      "detalle": "[]"
+    },
+    {
+      "prueba": "Sin peticiones externas durante pruebas completas",
+      "correcto": true,
+      "detalle": "[]"
+    }
+  ],
+  "fecha": "30 de septiembre de 2026",
+  "navegador": "Chrome/154.0.8037.92",
+  "errores_consola": [],
+  "peticiones_externas": [],
+  "resumen": {
+    "total": 191,
+    "aprobadas": 191,
+    "fallidas": 0,
+    "combinaciones_de_respuesta": 65
+  }
+}

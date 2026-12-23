@@ -1,0 +1,528 @@
+{
+  "fecha": "2026-10-01T14:52:19.435237-05:00",
+  "casos": [
+    {
+      "prueba": "Tema claro inicial y botón accesible",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "prueba": "Ratón activa oscuro",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "prueba": "Enter restaura claro y conserva foco",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "prueba": "Espacio activa oscuro y conserva nombre/foco",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "prueba": "light: controles sin solapamiento ni desbordamiento a 320px",
+      "correcto": true,
+      "detalle": {
+        "ok": true,
+        "width": 320,
+        "scroll": 305,
+        "button": {
+          "x": 178.296875,
+          "y": 16,
+          "width": 44,
+          "height": 44,
+          "top": 16,
+          "right": 222.296875,
+          "bottom": 60,
+          "left": 178.296875
+        },
+        "actions": {
+          "x": 178.296875,
+          "y": 16,
+          "width": 110.703125,
+          "height": 44,
+          "top": 16,
+          "right": 289,
+          "bottom": 60,
+          "left": 178.296875
+        },
+        "brand": {
+          "x": 16,
+          "y": 19,
+          "width": 158.8125,
+          "height": 38,
+          "top": 19,
+          "right": 174.8125,
+          "bottom": 57,
+          "left": 16
+        }
+      }
+    },
+    {
+      "prueba": "light: controles sin solapamiento ni desbordamiento a 390px",
+      "correcto": true,
+      "detalle": {
+        "ok": true,
+        "width": 390,
+        "scroll": 375,
+        "button": {
+          "x": 248.296875,
+          "y": 16,
+          "width": 44,
+          "height": 44,
+          "top": 16,
+          "right": 292.296875,
+          "bottom": 60,
+          "left": 248.296875
+        },
+        "actions": {
+          "x": 248.296875,
+          "y": 16,
+          "width": 110.703125,
+          "height": 44,
+          "top": 16,
+          "right": 359,
+          "bottom": 60,
+          "left": 248.296875
+        },
+        "brand": {
+          "x": 16,
+          "y": 19,
+          "width": 158.8125,
+          "height": 38,
+          "top": 19,
+          "right": 174.8125,
+          "bottom": 57,
+          "left": 16
+        }
+      }
+    },
+    {
+      "prueba": "light: menú móvil funcional",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "prueba": "light: controles sin solapamiento ni desbordamiento a 768px",
+      "correcto": true,
+      "detalle": {
+        "ok": true,
+        "width": 768,
+        "scroll": 753,
+        "button": {
+          "x": 497.921875,
+          "y": 15.984375,
+          "width": 117.46875,
+          "height": 44,
+          "top": 15.984375,
+          "right": 615.390625,
+          "bottom": 59.984375,
+          "left": 497.921875
+        },
+        "actions": {
+          "x": 497.921875,
+          "y": 13.796875,
+          "width": 223.078125,
+          "height": 48.390625,
+          "top": 13.796875,
+          "right": 721,
+          "bottom": 62.1875,
+          "left": 497.921875
+        },
+        "brand": {
+          "x": 32,
+          "y": 16,
+          "width": 195.40625,
+          "height": 44,
+          "top": 16,
+          "right": 227.40625,
+          "bottom": 60,
+          "left": 32
+        }
+      }
+    },
+    {
+      "prueba": "light: controles sin solapamiento ni desbordamiento a 1024px",
+      "correcto": true,
+      "detalle": {
+        "ok": true,
+        "width": 1024,
+        "scroll": 1009,
+        "button": {
+          "x": 753.921875,
+          "y": 15.984375,
+          "width": 117.46875,
+          "height": 44,
+          "top": 15.984375,
+          "right": 871.390625,
+          "bottom": 59.984375,
+          "left": 753.921875
+        },
+        "actions": {
+          "x": 753.921875,
+          "y": 13.796875,
+          "width": 223.078125,
+          "height": 48.390625,
+          "top": 13.796875,
+          "right": 977,
+          "bottom": 62.1875,
+          "left": 753.921875
+        },
+        "brand": {
+          "x": 32,
+          "y": 16,
+          "width": 195.40625,
+          "height": 44,
+          "top": 16,
+          "right": 227.40625,
+          "bottom": 60,
+          "left": 32
+        }
+      }
+    },
+    {
+      "prueba": "light: controles sin solapamiento ni desbordamiento a 1440px",
+      "correcto": true,
+      "detalle": {
+        "ok": true,
+        "width": 1440,
+        "scroll": 1425,
+        "button": {
+          "x": 1185.03125,
+          "y": 22,
+          "width": 117.46875,
+          "height": 44,
+          "top": 22,
+          "right": 1302.5,
+          "bottom": 66,
+          "left": 1185.03125
+        },
+        "actions": {
+          "x": 1185.03125,
+          "y": 22,
+          "width": 117.46875,
+          "height": 44,
+          "top": 22,
+          "right": 1302.5,
+          "bottom": 66,
+          "left": 1185.03125
+        },
+        "brand": {
+          "x": 122.5,
+          "y": 22,
+          "width": 195.40625,
+          "height": 44,
+          "top": 22,
+          "right": 317.90625,
+          "bottom": 66,
+          "left": 122.5
+        }
+      }
+    },
+    {
+      "prueba": "light: regresión de todas las opciones y resultados de actividades",
+      "correcto": true,
+      "detalle": {
+        "casos": 156,
+        "fallos": []
+      }
+    },
+    {
+      "prueba": "light: contraste de textos y foco",
+      "correcto": true,
+      "detalle": {
+        "minimum": 4.520704151605934,
+        "failures": [],
+        "focusRatio": 6.155548037476105
+      }
+    },
+    {
+      "prueba": "dark: controles sin solapamiento ni desbordamiento a 320px",
+      "correcto": true,
+      "detalle": {
+        "ok": true,
+        "width": 320,
+        "scroll": 305,
+        "button": {
+          "x": 178.296875,
+          "y": 16,
+          "width": 44,
+          "height": 44,
+          "top": 16,
+          "right": 222.296875,
+          "bottom": 60,
+          "left": 178.296875
+        },
+        "actions": {
+          "x": 178.296875,
+          "y": 16,
+          "width": 110.703125,
+          "height": 44,
+          "top": 16,
+          "right": 289,
+          "bottom": 60,
+          "left": 178.296875
+        },
+        "brand": {
+          "x": 16,
+          "y": 19,
+          "width": 158.8125,
+          "height": 38,
+          "top": 19,
+          "right": 174.8125,
+          "bottom": 57,
+          "left": 16
+        }
+      }
+    },
+    {
+      "prueba": "dark: controles sin solapamiento ni desbordamiento a 390px",
+      "correcto": true,
+      "detalle": {
+        "ok": true,
+        "width": 390,
+        "scroll": 375,
+        "button": {
+          "x": 248.296875,
+          "y": 16,
+          "width": 44,
+          "height": 44,
+          "top": 16,
+          "right": 292.296875,
+          "bottom": 60,
+          "left": 248.296875
+        },
+        "actions": {
+          "x": 248.296875,
+          "y": 16,
+          "width": 110.703125,
+          "height": 44,
+          "top": 16,
+          "right": 359,
+          "bottom": 60,
+          "left": 248.296875
+        },
+        "brand": {
+          "x": 16,
+          "y": 19,
+          "width": 158.8125,
+          "height": 38,
+          "top": 19,
+          "right": 174.8125,
+          "bottom": 57,
+          "left": 16
+        }
+      }
+    },
+    {
+      "prueba": "dark: menú móvil funcional",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "prueba": "dark: controles sin solapamiento ni desbordamiento a 768px",
+      "correcto": true,
+      "detalle": {
+        "ok": true,
+        "width": 768,
+        "scroll": 753,
+        "button": {
+          "x": 497.921875,
+          "y": 15.984375,
+          "width": 117.46875,
+          "height": 44,
+          "top": 15.984375,
+          "right": 615.390625,
+          "bottom": 59.984375,
+          "left": 497.921875
+        },
+        "actions": {
+          "x": 497.921875,
+          "y": 13.796875,
+          "width": 223.078125,
+          "height": 48.390625,
+          "top": 13.796875,
+          "right": 721,
+          "bottom": 62.1875,
+          "left": 497.921875
+        },
+        "brand": {
+          "x": 32,
+          "y": 16,
+          "width": 195.40625,
+          "height": 44,
+          "top": 16,
+          "right": 227.40625,
+          "bottom": 60,
+          "left": 32
+        }
+      }
+    },
+    {
+      "prueba": "dark: controles sin solapamiento ni desbordamiento a 1024px",
+      "correcto": true,
+      "detalle": {
+        "ok": true,
+        "width": 1024,
+        "scroll": 1009,
+        "button": {
+          "x": 753.921875,
+          "y": 15.984375,
+          "width": 117.46875,
+          "height": 44,
+          "top": 15.984375,
+          "right": 871.390625,
+          "bottom": 59.984375,
+          "left": 753.921875
+        },
+        "actions": {
+          "x": 753.921875,
+          "y": 13.796875,
+          "width": 223.078125,
+          "height": 48.390625,
+          "top": 13.796875,
+          "right": 977,
+          "bottom": 62.1875,
+          "left": 753.921875
+        },
+        "brand": {
+          "x": 32,
+          "y": 16,
+          "width": 195.40625,
+          "height": 44,
+          "top": 16,
+          "right": 227.40625,
+          "bottom": 60,
+          "left": 32
+        }
+      }
+    },
+    {
+      "prueba": "dark: controles sin solapamiento ni desbordamiento a 1440px",
+      "correcto": true,
+      "detalle": {
+        "ok": true,
+        "width": 1440,
+        "scroll": 1425,
+        "button": {
+          "x": 1185.03125,
+          "y": 22,
+          "width": 117.46875,
+          "height": 44,
+          "top": 22,
+          "right": 1302.5,
+          "bottom": 66,
+          "left": 1185.03125
+        },
+        "actions": {
+          "x": 1185.03125,
+          "y": 22,
+          "width": 117.46875,
+          "height": 44,
+          "top": 22,
+          "right": 1302.5,
+          "bottom": 66,
+          "left": 1185.03125
+        },
+        "brand": {
+          "x": 122.5,
+          "y": 22,
+          "width": 195.40625,
+          "height": 44,
+          "top": 22,
+          "right": 317.90625,
+          "bottom": 66,
+          "left": 122.5
+        }
+      }
+    },
+    {
+      "prueba": "dark: regresión de todas las opciones y resultados de actividades",
+      "correcto": true,
+      "detalle": {
+        "casos": 156,
+        "fallos": []
+      }
+    },
+    {
+      "prueba": "dark: contraste de textos y foco",
+      "correcto": true,
+      "detalle": {
+        "minimum": 6.393965275476039,
+        "failures": [],
+        "focusRatio": 12.263411042105334
+      }
+    },
+    {
+      "prueba": "Cambiar tema conserva actividades, listas, detalles y navegación",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "prueba": "light: impresión clara",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "prueba": "light: retorno de impresión conserva tema",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "prueba": "dark: impresión clara",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "prueba": "dark: retorno de impresión conserva tema",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "prueba": "Oscuro respeta movimiento reducido",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "prueba": "Recarga restaura claro sin datos persistentes",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "prueba": "Sin JavaScript: claro, lectura y selector oculto",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "prueba": "Sin errores JavaScript/consola",
+      "correcto": true,
+      "detalle": []
+    },
+    {
+      "prueba": "Sin peticiones HTTP/HTTPS del sitio",
+      "correcto": true,
+      "detalle": []
+    }
+  ],
+  "contraste": {
+    "light": {
+      "minimum": 4.520704151605934,
+      "failures": [],
+      "focusRatio": 6.155548037476105
+    },
+    "dark": {
+      "minimum": 6.393965275476039,
+      "failures": [],
+      "focusRatio": 12.263411042105334
+    }
+  },
+  "navegador": "Chrome/154.0.8037.92",
+  "entorno": "Windows; file://; red desactivada; tamaños móviles emulados",
+  "resumen": {
+    "total": 30,
+    "aprobadas": 30,
+    "fallidas": 0
+  }
+}

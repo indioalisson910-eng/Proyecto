@@ -1,0 +1,17 @@
+# Archivos temporales de Python y de editores
+__pycache__/
+*.py[cod]
+~$*
+Thumbs.db
+.DS_Store
+
+# Imágenes auxiliares de la revisión del informe
+/documentacion/revision/page-*.png
+/documentacion/revision/resumen-*.png
+
+# Configuración y credenciales locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key

@@ -1,0 +1,94 @@
+[
+  {
+    "prueba": "Carga por file:// con red desactivada",
+    "correcto": true
+  },
+  {
+    "prueba": "Todos los enlaces internos tienen destino",
+    "correcto": true
+  },
+  {
+    "prueba": "Imagen local cargada",
+    "correcto": true
+  },
+  {
+    "prueba": "Sin IDs duplicados",
+    "correcto": true
+  },
+  {
+    "prueba": "Sin estilos ni eventos inline",
+    "correcto": true
+  },
+  {
+    "prueba": "Quiz: 10, 8, 7, 5, 4 y 0 puntos, bloqueo y reinicio",
+    "correcto": true
+  },
+  {
+    "prueba": "tf: aciertos, errores, resultado y reinicio",
+    "correcto": true
+  },
+  {
+    "prueba": "risk: aciertos, errores, resultado y reinicio",
+    "correcto": true
+  },
+  {
+    "prueba": "Checklists: contar y reiniciar ambas listas",
+    "correcto": true
+  },
+  {
+    "prueba": "Tarjetas desplegables abren y cierran",
+    "correcto": true
+  },
+  {
+    "prueba": "Sin desbordamiento horizontal a 1440px",
+    "correcto": true
+  },
+  {
+    "prueba": "Sin desbordamiento horizontal a 1024px",
+    "correcto": true
+  },
+  {
+    "prueba": "Sin desbordamiento horizontal a 768px",
+    "correcto": true
+  },
+  {
+    "prueba": "Sin desbordamiento horizontal a 390px",
+    "correcto": true
+  },
+  {
+    "prueba": "Menu movil: abrir, navegar y cerrar",
+    "correcto": true
+  },
+  {
+    "prueba": "Menu movil: cierre con Escape",
+    "correcto": true
+  },
+  {
+    "prueba": "Sin desbordamiento horizontal a 320px",
+    "correcto": true
+  },
+  {
+    "prueba": "Respeta movimiento reducido",
+    "correcto": true
+  },
+  {
+    "prueba": "Impresion enfocada en ayuda y recursos",
+    "correcto": true
+  },
+  {
+    "prueba": "Evidencias visibles para impresion",
+    "correcto": true
+  },
+  {
+    "prueba": "Estado restaurado tras impresion",
+    "correcto": true
+  },
+  {
+    "prueba": "Sin errores JavaScript ni consola",
+    "correcto": true
+  },
+  {
+    "prueba": "Sin solicitudes HTTP/HTTPS del sitio",
+    "correcto": true
+  }
+]
